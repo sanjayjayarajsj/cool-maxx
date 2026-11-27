@@ -8,9 +8,9 @@ export const SITE = {
   tagline: 'A/C Spare Parts',
 
   // ---------- contact details (shown on Contact page + footer) ----------
-  phone: '+91 00000 00000',          // TODO: your phone
-  whatsapp: '910000000000',          // TODO: digits only, with country code (leave '' to hide WhatsApp buttons)
-  email: 'info@yourdomain.com',      // TODO: your public email
+  phone: '0541706956',          // TODO: your phone
+  whatsapp: '0541706956',          // TODO: digits only, with country code (leave '' to hide WhatsApp buttons)
+  email: ' coolmaxacspareparts@gmail.com',      // TODO: your public email
   hours: 'Mon – Sat · 9:00 AM – 7:00 PM',
   addressLines: ['Cool Maxx Office', '123 Main Street, Suite 4B', 'City, State, PIN'], // TODO
 
