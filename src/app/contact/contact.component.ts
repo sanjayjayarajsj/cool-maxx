@@ -18,7 +18,7 @@ type Status = 'idle' | 'sending' | 'success' | 'error';
 })
 export class ContactComponent implements OnInit {
   site = SITE;
-  mapUrl = `https://maps.google.com/maps?q=${encodeURIComponent(SITE.mapQuery)}&output=embed`;
+  mapUrl = `https://maps.google.com/maps?q=${encodeURIComponent(SITE.mapQuery)}&z=16&output=embed`;
 
   private fb = inject(FormBuilder);
   private email = inject(EmailService);

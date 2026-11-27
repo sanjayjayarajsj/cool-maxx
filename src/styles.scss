@@ -51,7 +51,10 @@ button { font: inherit; cursor: pointer; }
 
 /* ---------- layout ---------- */
 .container { width: min(1200px, 100% - 3rem); margin-inline: auto; }
-.section { padding: clamp(4rem, 8vw, 7rem) 0; }
+@media (max-width: 480px) {
+  .container { width: min(1200px, 100% - 1.8rem); }
+}
+.section { padding: clamp(3.5rem, 7vw, 6.5rem) 0; }
 .section--tint { background: var(--ice-100); }
 .section--dark { background: var(--navy-900); color: #fff; }
 
@@ -109,7 +112,7 @@ button { font: inherit; cursor: pointer; }
     background-image: linear-gradient(rgba(255,255,255,.05) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.05) 1px, transparent 1px);
     background-size: 46px 46px; mask-image: radial-gradient(ellipse at 70% 0, #000, transparent 70%); }
   .container { position: relative; z-index: 1; }
-  h1 { font-size: clamp(2.2rem, 5vw, 3.6rem); }
+  h1 { font-size: clamp(1.85rem, 5vw, 3.6rem); }
   p { color: #b4c8e0; margin-top: 1rem; max-width: 560px; font-size: 1.05rem; }
   .eyebrow { color: var(--cyan-400); }
 }

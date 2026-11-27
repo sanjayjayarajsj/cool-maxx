@@ -10,12 +10,12 @@ export const SITE = {
   // ---------- contact details (shown on Contact page + footer) ----------
   phone: '0541706956',          // TODO: your phone
   whatsapp: '0541706956',          // TODO: digits only, with country code (leave '' to hide WhatsApp buttons)
-  email: ' coolmaxacspareparts@gmail.com',      // TODO: your public email
+  email: 'coolmaxacspareparts@gmail.com',
   hours: 'Mon – Sat · 9:00 AM – 7:00 PM',
-  addressLines: ['Cool Maxx Office', '123 Main Street, Suite 4B', 'City, State, PIN'], // TODO
+  addressLines: ['Cool Maxx AC Spare Parts', 'Al Faisaliyah District', 'Riyadh, Saudi Arabia'],
 
-  // Google Maps: type your shop address / name here, the map will embed automatically
-  mapQuery: 'Cool Maxx AC Spare Parts',                          // TODO
+  // Google Maps: Shop location coordinates for accurate map pin
+  mapQuery: '24.5394421,46.8789711',
   mapLink: 'https://maps.app.goo.gl/QRRApgz4bmYBScHT8',          // "Open in Google Maps" button
 
   // ---------- EmailJS (https://dashboard.emailjs.com) ----------

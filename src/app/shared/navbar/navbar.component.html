@@ -6,10 +6,10 @@
 
     <nav class="links" aria-label="Main">
       @for (l of links; track l.path; let i = $index) {
-        <a [routerLink]="l.path" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: l.path === '/' }"
+        <a [routerLink]="l.path" (click)="close()" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: l.path === '/' }"
            [style.--i]="i">{{ l.label }}</a>
       }
-      <a routerLink="/contact" class="btn btn-primary cta" [style.--i]="links.length">
+      <a routerLink="/contact" (click)="close()" class="btn btn-primary cta" [style.--i]="links.length">
         Get a Quote
         <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
       </a>
